@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="de-CH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>smartmow.ch steht zum Verkauf</title>
+<meta name="description" content="Die Domain smartmow.ch steht zum Verkauf. Senden Sie Ihr Angebot direkt an den Inhaber.">
+<style>
+  :root { --ink: #16301f; --muted: #4d6355; --bg: #eef4ea; --card: #ffffff; --accent: #1f6b3a; --line: #7f9486; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width: 1000px; margin: 0 auto; padding: clamp(32px, 8vw, 96px) 20px; display: grid; gap: 48px; grid-template-columns: 1fr 1fr; align-items: start; }
+  h1 { font-size: clamp(2.4rem, 6vw, 3.8rem); line-height: 1.05; letter-spacing: -0.03em; margin: 0 0 16px; }
+  .lead { font-size: 1.25rem; margin: 0 0 16px; }
+  .en { color: var(--muted); margin: 0; }
+  form { background: var(--card); padding: 28px; border-radius: 12px; }
+  label { display: block; font-weight: 600; margin-bottom: 16px; }
+  input, textarea { display: block; width: 100%; margin-top: 6px; padding: 11px 12px; font: inherit; color: inherit; background: #fff; border: 1px solid var(--line); border-radius: 6px; }
+  input:focus-visible, textarea:focus-visible, button:focus-visible { outline: 3px solid #8cc79f; outline-offset: 2px; }
+  button { width: 100%; padding: 13px; font: inherit; font-weight: 600; color: #fff; background: var(--accent); border: 0; border-radius: 6px; cursor: pointer; }
+  button:hover { background: #17532c; }
+  .note { font-size: 0.875rem; color: var(--muted); margin: 14px 0 0; }
+  .trap { position: absolute; left: -9999px; }
+  @media (max-width: 760px) { main { grid-template-columns: 1fr; gap: 32px; } }
+</style>
+</head>
+<body>
+<main>
+  <section>
+    <h1>smartmow.ch</h1>
+    <p class="lead">Diese Domain steht zum Verkauf. Senden Sie Ihr Angebot direkt an den Inhaber.</p>
+    <p class="en" lang="en">This domain is for sale. Use the form to send the owner your offer.</p>
+  </section>
+
+  <form action="https://formspree.io/f/mgaydykv" method="POST">
+    <label>Name
+      <input type="text" name="name" autocomplete="name" required>
+    </label>
+    <label>E-Mail
+      <input type="email" name="email" autocomplete="email" required>
+    </label>
+    <label>Ihr Angebot in CHF (optional)
+      <input type="text" name="angebot" inputmode="numeric">
+    </label>
+    <label>Nachricht
+      <textarea name="message" rows="4" required></textarea>
+    </label>
+    <input type="hidden" name="_subject" value="Anfrage zu smartmow.ch">
+    <div class="trap" aria-hidden="true"><input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></div>
+    <button type="submit">Anfrage senden</button>
+    <p class="note">Ihre Angaben werden über den Dienst Formspree (USA) übermittelt und nur für diese Anfrage verwendet.</p>
+  </form>
+</main>
+</body>
+</html>
